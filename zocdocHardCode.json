@@ -160,17 +160,17 @@
     "name": "Dr. Priya Sharma, MD",
     "specialty": "Primary Care Physician",
     "sub_specialty": "Internal Medicine",
-    "practice_name": "Flatiron Health Associates",
+    "practice_name": "Weill Cornell Medicine",
     "address": {
-      "street": "45 W 20th St",
+      "street": "428 E 72nd St",
       "city": "New York",
       "state": "NY",
-      "zip": "10011"
+      "zip": "10021"
     },
     "distance_from_user_miles": 1.5,
     "contact": {
       "phone": "(212) 555-0563",
-      "website": "https://flatironhealth.com/priya-sharma"
+      "website": "https://weillcornell.org/doctors/priya-sharma"
     },
     "ratings": {
       "overall": 4.7,
@@ -180,7 +180,241 @@
       "total_reviews": 289
     },
     "insurance": {
-      "accepted": ["Aetna", "BlueCross BlueShield", "Cigna", "UnitedHealthcare", "Oscar Health", "Medicare"],
+      "accepted": ["Aetna", "BlueCross BlueShield", "UnitedHealthcare", "Medicare", "Oxford"],
+      "user_insurance_match": true
+    },
+    "availability": {
+      "accepting_new_patients": true,
+      "next_available": "2026-04-16T11:00:00",
+      "days_until_available": 5,
+      "available_slots": ["11:00 AM", "1:30 PM"]
+    },
+    "visit_types": ["Annual Checkup", "Sick Visit", "Telehealth", "Women's Health", "Geriatric Care"],
+    "copay_estimate": "$20",
+    "booking_link": "https://weillcornell.org/book/priya-sharma",
+    "composite_score": 91
+  },
+  {
+    "doctor_id": "DOC006",
+    "name": "Dr. David Nguyen, MD",
+    "specialty": "Cardiologist",
+    "sub_specialty": "Interventional Cardiology",
+    "practice_name": "Columbia Heart Associates",
+    "address": {
+      "street": "51 W 51st St",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10019"
+    },
+    "distance_from_user_miles": 1.7,
+    "contact": {
+      "phone": "(212) 555-0634",
+      "website": "https://columbiaheartassociates.com/david-nguyen"
+    },
+    "ratings": {
+      "overall": 4.9,
+      "bedside_manner": 4.8,
+      "wait_time": 4.4,
+      "staff_friendliness": 4.7,
+      "total_reviews": 401
+    },
+    "insurance": {
+      "accepted": ["Aetna", "BlueCross BlueShield", "Cigna", "UnitedHealthcare", "Medicare"],
+      "user_insurance_match": true
+    },
+    "availability": {
+      "accepting_new_patients": true,
+      "next_available": "2026-04-18T09:30:00",
+      "days_until_available": 7,
+      "available_slots": ["9:30 AM", "11:00 AM", "3:00 PM"]
+    },
+    "visit_types": ["Consultation", "EKG", "Stress Test", "Telehealth"],
+    "copay_estimate": "$40",
+    "booking_link": "https://columbiaheartassociates.com/book/david-nguyen",
+    "composite_score": 96
+  },
+  {
+    "doctor_id": "DOC007",
+    "name": "Dr. Rachel Goldman, MD",
+    "specialty": "Dermatologist",
+    "sub_specialty": "Cosmetic Dermatology",
+    "practice_name": "SkinHealth NYC",
+    "address": {
+      "street": "780 Park Ave",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10021"
+    },
+    "distance_from_user_miles": 1.9,
+    "contact": {
+      "phone": "(212) 555-0721",
+      "website": "https://skinhealthnyc.com/rachel-goldman"
+    },
+    "ratings": {
+      "overall": 4.7,
+      "bedside_manner": 4.6,
+      "wait_time": 4.1,
+      "staff_friendliness": 4.5,
+      "total_reviews": 334
+    },
+    "insurance": {
+      "accepted": ["Aetna", "UnitedHealthcare", "Oxford", "Cigna"],
+      "user_insurance_match": true
+    },
+    "availability": {
+      "accepting_new_patients": true,
+      "next_available": "2026-04-22T10:00:00",
+      "days_until_available": 11,
+      "available_slots": ["10:00 AM", "2:00 PM"]
+    },
+    "visit_types": ["Skin Exam", "Acne Treatment", "Mole Check", "Cosmetic Consult"],
+    "copay_estimate": "$40",
+    "booking_link": "https://skinhealthnyc.com/book/rachel-goldman",
+    "composite_score": 87
+  },
+  {
+    "doctor_id": "DOC008",
+    "name": "Dr. Anthony Russo, MD",
+    "specialty": "Orthopedic Surgeon",
+    "sub_specialty": "Sports Medicine",
+    "practice_name": "NYU Langone Orthopedics",
+    "address": {
+      "street": "333 E 38th St",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10016"
+    },
+    "distance_from_user_miles": 0.4,
+    "contact": {
+      "phone": "(212) 555-0812",
+      "website": "https://nyulangone.org/doctors/anthony-russo"
+    },
+    "ratings": {
+      "overall": 4.6,
+      "bedside_manner": 4.5,
+      "wait_time": 4.0,
+      "staff_friendliness": 4.4,
+      "total_reviews": 278
+    },
+    "insurance": {
+      "accepted": ["BlueCross BlueShield", "Aetna", "UnitedHealthcare", "Medicare", "Cigna"],
+      "user_insurance_match": true
+    },
+    "availability": {
+      "accepting_new_patients": true,
+      "next_available": "2026-04-20T14:00:00",
+      "days_until_available": 9,
+      "available_slots": ["2:00 PM", "4:00 PM"]
+    },
+    "visit_types": ["Consultation", "Post-Op Follow Up", "Injury Evaluation", "Telehealth"],
+    "copay_estimate": "$50",
+    "booking_link": "https://nyulangone.org/book/anthony-russo",
+    "composite_score": 83
+  },
+  {
+    "doctor_id": "DOC009",
+    "name": "Dr. Elena Vasquez, MD",
+    "specialty": "OB-GYN",
+    "sub_specialty": "Maternal-Fetal Medicine",
+    "practice_name": "Mount Sinai Women's Health",
+    "address": {
+      "street": "1176 5th Ave",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10029"
+    },
+    "distance_from_user_miles": 2.1,
+    "contact": {
+      "phone": "(212) 555-0945",
+      "website": "https://mountsinai.org/doctors/elena-vasquez"
+    },
+    "ratings": {
+      "overall": 4.8,
+      "bedside_manner": 4.9,
+      "wait_time": 4.3,
+      "staff_friendliness": 4.7,
+      "total_reviews": 356
+    },
+    "insurance": {
+      "accepted": ["Aetna", "BlueCross BlueShield", "UnitedHealthcare", "EmblemHealth", "Medicare"],
+      "user_insurance_match": true
+    },
+    "availability": {
+      "accepting_new_patients": true,
+      "next_available": "2026-04-17T10:30:00",
+      "days_until_available": 6,
+      "available_slots": ["10:30 AM", "1:00 PM", "3:30 PM"]
+    },
+    "visit_types": ["Annual Exam", "Prenatal Care", "Telehealth", "High-Risk Pregnancy"],
+    "copay_estimate": "$20",
+    "booking_link": "https://mountsinai.org/book/elena-vasquez",
+    "composite_score": 93
+  },
+  {
+    "doctor_id": "DOC010",
+    "name": "Dr. Kevin Park, MD",
+    "specialty": "Psychiatrist",
+    "sub_specialty": "Adult Psychiatry",
+    "practice_name": "Manhattan Behavioral Health",
+    "address": {
+      "street": "200 W 57th St",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10019"
+    },
+    "distance_from_user_miles": 2.4,
+    "contact": {
+      "phone": "(212) 555-1034",
+      "website": "https://manhattanbehavioral.com/kevin-park"
+    },
+    "ratings": {
+      "overall": 4.7,
+      "bedside_manner": 4.9,
+      "wait_time": 4.5,
+      "staff_friendliness": 4.6,
+      "total_reviews": 221
+    },
+    "insurance": {
+      "accepted": ["Aetna", "Cigna", "BlueCross BlueShield", "Oxford", "UnitedHealthcare"],
+      "user_insurance_match": true
+    },
+    "availability": {
+      "accepting_new_patients": true,
+      "next_available": "2026-04-19T11:00:00",
+      "days_until_available": 8,
+      "available_slots": ["11:00 AM", "2:00 PM", "5:00 PM"]
+    },
+    "visit_types": ["Initial Evaluation", "Medication Management", "Telehealth"],
+    "copay_estimate": "$30",
+    "booking_link": "https://manhattanbehavioral.com/book/kevin-park",
+    "composite_score": 90
+  },
+  {
+    "doctor_id": "DOC011",
+    "name": "Dr. Susan Weinberg, MD",
+    "specialty": "Neurologist",
+    "sub_specialty": "Headache Medicine",
+    "practice_name": "Weill Cornell Neurology",
+    "address": {
+      "street": "520 E 70th St",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10021"
+    },
+    "distance_from_user_miles": 2.6,
+    "contact": {
+      "phone": "(212) 555-1128",
+      "website": "https://weillcornell.org/doctors/susan-weinberg"
+    },
+    "ratings": {
+      "overall": 4.6,
+      "bedside_manner": 4.7,
+      "wait_time": 4.0,
+      "staff_friendliness": 4.4,
+      "total_reviews": 193
+    },
+    "insurance": {
+      "accepted": ["Aetna", "BlueCross BlueShield", "Cigna", "Medicare", "Oxford"],
       "user_insurance_match": true
     },
     "availability": {
@@ -189,9 +423,1647 @@
       "days_until_available": null,
       "available_slots": []
     },
-    "visit_types": ["Annual Checkup", "Sick Visit", "Telehealth"],
+    "visit_types": ["Consultation", "Follow-Up", "Telehealth"],
+    "copay_estimate": "$50",
+    "booking_link": "https://weillcornell.org/book/susan-weinberg",
+    "composite_score": 79
+  },
+  {
+    "doctor_id": "DOC012",
+    "name": "Dr. Marcus Johnson, MD",
+    "specialty": "Gastroenterologist",
+    "sub_specialty": "Inflammatory Bowel Disease",
+    "practice_name": "NYU Langone Gastroenterology",
+    "address": {
+      "street": "240 E 38th St",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10016"
+    },
+    "distance_from_user_miles": 0.3,
+    "contact": {
+      "phone": "(212) 555-1215",
+      "website": "https://nyulangone.org/doctors/marcus-johnson"
+    },
+    "ratings": {
+      "overall": 4.5,
+      "bedside_manner": 4.6,
+      "wait_time": 3.9,
+      "staff_friendliness": 4.4,
+      "total_reviews": 162
+    },
+    "insurance": {
+      "accepted": ["Aetna", "BlueCross BlueShield", "UnitedHealthcare", "Medicare", "Cigna"],
+      "user_insurance_match": true
+    },
+    "availability": {
+      "accepting_new_patients": true,
+      "next_available": "2026-04-25T09:00:00",
+      "days_until_available": 14,
+      "available_slots": ["9:00 AM", "11:30 AM"]
+    },
+    "visit_types": ["Consultation", "Colonoscopy", "Telehealth", "Follow-Up"],
+    "copay_estimate": "$50",
+    "booking_link": "https://nyulangone.org/book/marcus-johnson",
+    "composite_score": 81
+  },
+  {
+    "doctor_id": "DOC013",
+    "name": "Dr. Amy Fitzgerald, MD",
+    "specialty": "Endocrinologist",
+    "sub_specialty": "Diabetes & Metabolism",
+    "practice_name": "Columbia Endocrinology",
+    "address": {
+      "street": "161 Fort Washington Ave",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10032"
+    },
+    "distance_from_user_miles": 3.1,
+    "contact": {
+      "phone": "(212) 555-1302",
+      "website": "https://columbiadoctors.org/amy-fitzgerald"
+    },
+    "ratings": {
+      "overall": 4.8,
+      "bedside_manner": 4.9,
+      "wait_time": 4.2,
+      "staff_friendliness": 4.6,
+      "total_reviews": 274
+    },
+    "insurance": {
+      "accepted": ["Aetna", "BlueCross BlueShield", "Cigna", "UnitedHealthcare", "Medicare", "Medicaid"],
+      "user_insurance_match": true
+    },
+    "availability": {
+      "accepting_new_patients": true,
+      "next_available": "2026-04-28T10:00:00",
+      "days_until_available": 17,
+      "available_slots": ["10:00 AM", "2:30 PM"]
+    },
+    "visit_types": ["Consultation", "Diabetes Management", "Telehealth", "Follow-Up"],
+    "copay_estimate": "$40",
+    "booking_link": "https://columbiadoctors.org/book/amy-fitzgerald",
+    "composite_score": 89
+  },
+  {
+    "doctor_id": "DOC014",
+    "name": "Dr. Robert Chang, MD",
+    "specialty": "Pulmonologist",
+    "sub_specialty": "Sleep Medicine",
+    "practice_name": "NYU Langone Pulmonology",
+    "address": {
+      "street": "462 First Ave",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10016"
+    },
+    "distance_from_user_miles": 0.6,
+    "contact": {
+      "phone": "(212) 555-1441",
+      "website": "https://nyulangone.org/doctors/robert-chang"
+    },
+    "ratings": {
+      "overall": 4.4,
+      "bedside_manner": 4.5,
+      "wait_time": 4.1,
+      "staff_friendliness": 4.3,
+      "total_reviews": 148
+    },
+    "insurance": {
+      "accepted": ["Aetna", "BlueCross BlueShield", "UnitedHealthcare", "Medicare"],
+      "user_insurance_match": true
+    },
+    "availability": {
+      "accepting_new_patients": true,
+      "next_available": "2026-05-02T13:00:00",
+      "days_until_available": 21,
+      "available_slots": ["1:00 PM", "3:30 PM"]
+    },
+    "visit_types": ["Consultation", "Sleep Study", "Spirometry", "Telehealth"],
+    "copay_estimate": "$50",
+    "booking_link": "https://nyulangone.org/book/robert-chang",
+    "composite_score": 77
+  },
+  {
+    "doctor_id": "DOC015",
+    "name": "Dr. Nina Patel, MD",
+    "specialty": "Rheumatologist",
+    "sub_specialty": "Autoimmune Diseases",
+    "practice_name": "Hospital for Special Surgery",
+    "address": {
+      "street": "535 E 70th St",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10021"
+    },
+    "distance_from_user_miles": 2.8,
+    "contact": {
+      "phone": "(212) 555-1537",
+      "website": "https://hss.edu/doctors/nina-patel"
+    },
+    "ratings": {
+      "overall": 4.9,
+      "bedside_manner": 4.9,
+      "wait_time": 4.4,
+      "staff_friendliness": 4.8,
+      "total_reviews": 387
+    },
+    "insurance": {
+      "accepted": ["Aetna", "BlueCross BlueShield", "Cigna", "UnitedHealthcare", "Oxford", "Medicare"],
+      "user_insurance_match": true
+    },
+    "availability": {
+      "accepting_new_patients": true,
+      "next_available": "2026-05-05T09:30:00",
+      "days_until_available": 24,
+      "available_slots": ["9:30 AM", "11:00 AM"]
+    },
+    "visit_types": ["Consultation", "Joint Injection", "Telehealth", "Follow-Up"],
+    "copay_estimate": "$50",
+    "booking_link": "https://hss.edu/book/nina-patel",
+    "composite_score": 95
+  },
+  {
+    "doctor_id": "DOC016",
+    "name": "Dr. Thomas Brennan, MD",
+    "specialty": "Urologist",
+    "sub_specialty": "Men's Health",
+    "practice_name": "Mount Sinai Urology",
+    "address": {
+      "street": "5 E 98th St",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10029"
+    },
+    "distance_from_user_miles": 3.4,
+    "contact": {
+      "phone": "(212) 555-1623",
+      "website": "https://mountsinai.org/doctors/thomas-brennan"
+    },
+    "ratings": {
+      "overall": 4.5,
+      "bedside_manner": 4.6,
+      "wait_time": 4.0,
+      "staff_friendliness": 4.3,
+      "total_reviews": 201
+    },
+    "insurance": {
+      "accepted": ["Aetna", "BlueCross BlueShield", "Cigna", "UnitedHealthcare", "Medicare"],
+      "user_insurance_match": true
+    },
+    "availability": {
+      "accepting_new_patients": true,
+      "next_available": "2026-04-23T14:00:00",
+      "days_until_available": 12,
+      "available_slots": ["2:00 PM", "4:00 PM"]
+    },
+    "visit_types": ["Consultation", "Prostate Screening", "Telehealth", "Follow-Up"],
+    "copay_estimate": "$50",
+    "booking_link": "https://mountsinai.org/book/thomas-brennan",
+    "composite_score": 80
+  },
+  {
+    "doctor_id": "DOC017",
+    "name": "Dr. Olivia Martin, MD",
+    "specialty": "Ophthalmologist",
+    "sub_specialty": "Retina & Vitreous",
+    "practice_name": "New York Eye & Ear Infirmary",
+    "address": {
+      "street": "310 E 14th St",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10003"
+    },
+    "distance_from_user_miles": 1.0,
+    "contact": {
+      "phone": "(212) 555-1714",
+      "website": "https://nyee.edu/doctors/olivia-martin"
+    },
+    "ratings": {
+      "overall": 4.7,
+      "bedside_manner": 4.7,
+      "wait_time": 4.2,
+      "staff_friendliness": 4.5,
+      "total_reviews": 319
+    },
+    "insurance": {
+      "accepted": ["Aetna", "BlueCross BlueShield", "UnitedHealthcare", "EmblemHealth", "Medicare"],
+      "user_insurance_match": true
+    },
+    "availability": {
+      "accepting_new_patients": true,
+      "next_available": "2026-04-21T10:00:00",
+      "days_until_available": 10,
+      "available_slots": ["10:00 AM", "12:00 PM", "3:00 PM"]
+    },
+    "visit_types": ["Eye Exam", "Retinal Imaging", "Telehealth", "Follow-Up"],
+    "copay_estimate": "$40",
+    "booking_link": "https://nyee.edu/book/olivia-martin",
+    "composite_score": 86
+  },
+  {
+    "doctor_id": "DOC018",
+    "name": "Dr. Henry Liu, MD",
+    "specialty": "Allergist",
+    "sub_specialty": "Immunology",
+    "practice_name": "Allergy & Asthma Associates of NY",
+    "address": {
+      "street": "130 E 77th St",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10075"
+    },
+    "distance_from_user_miles": 2.2,
+    "contact": {
+      "phone": "(212) 555-1809",
+      "website": "https://allergyasthmaassocny.com/henry-liu"
+    },
+    "ratings": {
+      "overall": 4.6,
+      "bedside_manner": 4.7,
+      "wait_time": 4.3,
+      "staff_friendliness": 4.5,
+      "total_reviews": 183
+    },
+    "insurance": {
+      "accepted": ["Aetna", "Cigna", "BlueCross BlueShield", "UnitedHealthcare", "Oxford"],
+      "user_insurance_match": true
+    },
+    "availability": {
+      "accepting_new_patients": true,
+      "next_available": "2026-04-16T09:00:00",
+      "days_until_available": 5,
+      "available_slots": ["9:00 AM", "11:00 AM", "2:30 PM"]
+    },
+    "visit_types": ["Allergy Testing", "Immunotherapy", "Asthma Management", "Telehealth"],
+    "copay_estimate": "$40",
+    "booking_link": "https://allergyasthmaassocny.com/book/henry-liu",
+    "composite_score": 84
+  },
+  {
+    "doctor_id": "DOC019",
+    "name": "Dr. Catherine Brooks, MD",
+    "specialty": "Hematologist",
+    "sub_specialty": "Oncology",
+    "practice_name": "Memorial Sloan Kettering",
+    "address": {
+      "street": "1275 York Ave",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10065"
+    },
+    "distance_from_user_miles": 2.9,
+    "contact": {
+      "phone": "(212) 555-1923",
+      "website": "https://mskcc.org/doctors/catherine-brooks"
+    },
+    "ratings": {
+      "overall": 4.9,
+      "bedside_manner": 5.0,
+      "wait_time": 4.3,
+      "staff_friendliness": 4.8,
+      "total_reviews": 512
+    },
+    "insurance": {
+      "accepted": ["Aetna", "BlueCross BlueShield", "Cigna", "UnitedHealthcare", "Medicare", "Oxford"],
+      "user_insurance_match": true
+    },
+    "availability": {
+      "accepting_new_patients": true,
+      "next_available": "2026-05-10T10:00:00",
+      "days_until_available": 29,
+      "available_slots": ["10:00 AM"]
+    },
+    "visit_types": ["Consultation", "Chemotherapy Management", "Follow-Up", "Second Opinion"],
+    "copay_estimate": "$50",
+    "booking_link": "https://mskcc.org/book/catherine-brooks",
+    "composite_score": 98
+  },
+  {
+    "doctor_id": "DOC020",
+    "name": "Dr. Jason Wright, MD",
+    "specialty": "Primary Care Physician",
+    "sub_specialty": "Geriatric Medicine",
+    "practice_name": "Lenox Hill Hospital",
+    "address": {
+      "street": "100 E 77th St",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10075"
+    },
+    "distance_from_user_miles": 2.3,
+    "contact": {
+      "phone": "(212) 555-2017",
+      "website": "https://lenoxhill.northwell.edu/doctors/jason-wright"
+    },
+    "ratings": {
+      "overall": 4.4,
+      "bedside_manner": 4.6,
+      "wait_time": 4.0,
+      "staff_friendliness": 4.3,
+      "total_reviews": 137
+    },
+    "insurance": {
+      "accepted": ["BlueCross BlueShield", "Cigna", "Medicare", "Medicaid", "EmblemHealth"],
+      "user_insurance_match": true
+    },
+    "availability": {
+      "accepting_new_patients": true,
+      "next_available": "2026-04-14T09:00:00",
+      "days_until_available": 3,
+      "available_slots": ["9:00 AM", "10:30 AM", "1:00 PM"]
+    },
+    "visit_types": ["Annual Checkup", "Sick Visit", "Geriatric Assessment", "Telehealth"],
     "copay_estimate": "$0",
-    "booking_link": null,
+    "booking_link": "https://lenoxhill.northwell.edu/book/jason-wright",
+    "composite_score": 76
+  },
+  {
+    "doctor_id": "DOC021",
+    "name": "Dr. Maria Santos, MD",
+    "specialty": "Pediatrician",
+    "sub_specialty": "Developmental Pediatrics",
+    "practice_name": "Weill Cornell Pediatrics",
+    "address": {
+      "street": "525 E 68th St",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10065"
+    },
+    "distance_from_user_miles": 2.5,
+    "contact": {
+      "phone": "(212) 555-2104",
+      "website": "https://weillcornell.org/doctors/maria-santos"
+    },
+    "ratings": {
+      "overall": 4.8,
+      "bedside_manner": 4.9,
+      "wait_time": 4.5,
+      "staff_friendliness": 4.7,
+      "total_reviews": 298
+    },
+    "insurance": {
+      "accepted": ["Aetna", "BlueCross BlueShield", "Cigna", "UnitedHealthcare", "Medicaid"],
+      "user_insurance_match": true
+    },
+    "availability": {
+      "accepting_new_patients": true,
+      "next_available": "2026-04-13T11:00:00",
+      "days_until_available": 2,
+      "available_slots": ["11:00 AM", "2:00 PM", "4:30 PM"]
+    },
+    "visit_types": ["Well Visit", "Sick Visit", "Developmental Screening", "Telehealth"],
+    "copay_estimate": "$20",
+    "booking_link": "https://weillcornell.org/book/maria-santos",
+    "composite_score": 92
+  },
+  {
+    "doctor_id": "DOC022",
+    "name": "Dr. Andrew Hoffman, MD",
+    "specialty": "Nephrologist",
+    "sub_specialty": "Chronic Kidney Disease",
+    "practice_name": "NYU Langone Nephrology",
+    "address": {
+      "street": "530 First Ave",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10016"
+    },
+    "distance_from_user_miles": 0.5,
+    "contact": {
+      "phone": "(212) 555-2231",
+      "website": "https://nyulangone.org/doctors/andrew-hoffman"
+    },
+    "ratings": {
+      "overall": 4.5,
+      "bedside_manner": 4.6,
+      "wait_time": 4.1,
+      "staff_friendliness": 4.4,
+      "total_reviews": 154
+    },
+    "insurance": {
+      "accepted": ["Aetna", "BlueCross BlueShield", "UnitedHealthcare", "Medicare", "Medicaid"],
+      "user_insurance_match": true
+    },
+    "availability": {
+      "accepting_new_patients": true,
+      "next_available": "2026-04-30T10:00:00",
+      "days_until_available": 19,
+      "available_slots": ["10:00 AM", "1:30 PM"]
+    },
+    "visit_types": ["Consultation", "Dialysis Management", "Telehealth", "Follow-Up"],
+    "copay_estimate": "$50",
+    "booking_link": "https://nyulangone.org/book/andrew-hoffman",
+    "composite_score": 78
+  },
+  {
+    "doctor_id": "DOC023",
+    "name": "Dr. Jennifer Walsh, MD",
+    "specialty": "Infectious Disease Specialist",
+    "sub_specialty": "HIV/AIDS",
+    "practice_name": "Bellevue Hospital Center",
+    "address": {
+      "street": "462 First Ave",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10016"
+    },
+    "distance_from_user_miles": 0.6,
+    "contact": {
+      "phone": "(212) 555-2318",
+      "website": "https://bellevuehospital.com/doctors/jennifer-walsh"
+    },
+    "ratings": {
+      "overall": 4.6,
+      "bedside_manner": 4.8,
+      "wait_time": 3.8,
+      "staff_friendliness": 4.3,
+      "total_reviews": 176
+    },
+    "insurance": {
+      "accepted": ["Medicare", "Medicaid", "EmblemHealth", "Cigna", "Aetna"],
+      "user_insurance_match": true
+    },
+    "availability": {
+      "accepting_new_patients": true,
+      "next_available": "2026-04-17T09:00:00",
+      "days_until_available": 6,
+      "available_slots": ["9:00 AM", "11:30 AM", "2:00 PM"]
+    },
+    "visit_types": ["Consultation", "HIV Management", "Travel Medicine", "Telehealth"],
+    "copay_estimate": "$0",
+    "booking_link": "https://bellevuehospital.com/book/jennifer-walsh",
+    "composite_score": 82
+  },
+  {
+    "doctor_id": "DOC024",
+    "name": "Dr. Carlos Mendez, MD",
+    "specialty": "Neurologist",
+    "sub_specialty": "Movement Disorders",
+    "practice_name": "Columbia Neurology",
+    "address": {
+      "street": "710 W 168th St",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10032"
+    },
+    "distance_from_user_miles": 4.2,
+    "contact": {
+      "phone": "(212) 555-2409",
+      "website": "https://columbiadoctors.org/carlos-mendez"
+    },
+    "ratings": {
+      "overall": 4.7,
+      "bedside_manner": 4.8,
+      "wait_time": 4.0,
+      "staff_friendliness": 4.5,
+      "total_reviews": 231
+    },
+    "insurance": {
+      "accepted": ["Aetna", "BlueCross BlueShield", "UnitedHealthcare", "Medicare", "Oxford"],
+      "user_insurance_match": true
+    },
+    "availability": {
+      "accepting_new_patients": true,
+      "next_available": "2026-05-08T11:00:00",
+      "days_until_available": 27,
+      "available_slots": ["11:00 AM", "2:30 PM"]
+    },
+    "visit_types": ["Consultation", "DBS Follow-Up", "Telehealth", "Second Opinion"],
+    "copay_estimate": "$50",
+    "booking_link": "https://columbiadoctors.org/book/carlos-mendez",
+    "composite_score": 85
+  },
+  {
+    "doctor_id": "DOC025",
+    "name": "Dr. Patricia Lee, MD",
+    "specialty": "Primary Care Physician",
+    "sub_specialty": "Preventive Medicine",
+    "practice_name": "One Medical Midtown",
+    "address": {
+      "street": "18 W 48th St",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10036"
+    },
+    "distance_from_user_miles": 1.8,
+    "contact": {
+      "phone": "(212) 555-2512",
+      "website": "https://onemedical.com/nyc/patricia-lee"
+    },
+    "ratings": {
+      "overall": 4.8,
+      "bedside_manner": 4.9,
+      "wait_time": 4.8,
+      "staff_friendliness": 4.9,
+      "total_reviews": 445
+    },
+    "insurance": {
+      "accepted": ["Aetna", "BlueCross BlueShield", "Cigna", "UnitedHealthcare", "Oscar Health"],
+      "user_insurance_match": true
+    },
+    "availability": {
+      "accepting_new_patients": true,
+      "next_available": "2026-04-12T08:00:00",
+      "days_until_available": 1,
+      "available_slots": ["8:00 AM", "10:00 AM", "12:00 PM", "4:00 PM"]
+    },
+    "visit_types": ["Annual Checkup", "Sick Visit", "Telehealth", "Mental Health Screening"],
+    "copay_estimate": "$20",
+    "booking_link": "https://onemedical.com/book/patricia-lee",
+    "composite_score": 97
+  },
+  {
+    "doctor_id": "DOC026",
+    "name": "Dr. Benjamin Clarke, MD",
+    "specialty": "Surgeon",
+    "sub_specialty": "Bariatric Surgery",
+    "practice_name": "Mount Sinai Bariatric Center",
+    "address": {
+      "street": "1176 5th Ave",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10029"
+    },
+    "distance_from_user_miles": 2.1,
+    "contact": {
+      "phone": "(212) 555-2607",
+      "website": "https://mountsinai.org/doctors/benjamin-clarke"
+    },
+    "ratings": {
+      "overall": 4.6,
+      "bedside_manner": 4.6,
+      "wait_time": 4.1,
+      "staff_friendliness": 4.4,
+      "total_reviews": 209
+    },
+    "insurance": {
+      "accepted": ["Aetna", "BlueCross BlueShield", "Cigna", "UnitedHealthcare", "Medicare"],
+      "user_insurance_match": true
+    },
+    "availability": {
+      "accepting_new_patients": true,
+      "next_available": "2026-05-15T09:00:00",
+      "days_until_available": 34,
+      "available_slots": ["9:00 AM", "11:30 AM"]
+    },
+    "visit_types": ["Consultation", "Pre-Op Evaluation", "Post-Op Follow-Up"],
+    "copay_estimate": "$50",
+    "booking_link": "https://mountsinai.org/book/benjamin-clarke",
+    "composite_score": 80
+  },
+  {
+    "doctor_id": "DOC027",
+    "name": "Dr. Yuki Tanaka, MD",
+    "specialty": "Radiologist",
+    "sub_specialty": "Diagnostic Imaging",
+    "practice_name": "NYU Langone Radiology",
+    "address": {
+      "street": "660 First Ave",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10016"
+    },
+    "distance_from_user_miles": 0.7,
+    "contact": {
+      "phone": "(212) 555-2741",
+      "website": "https://nyulangone.org/doctors/yuki-tanaka"
+    },
+    "ratings": {
+      "overall": 4.5,
+      "bedside_manner": 4.4,
+      "wait_time": 4.2,
+      "staff_friendliness": 4.4,
+      "total_reviews": 128
+    },
+    "insurance": {
+      "accepted": ["Aetna", "BlueCross BlueShield", "UnitedHealthcare", "Cigna", "Medicare"],
+      "user_insurance_match": true
+    },
+    "availability": {
+      "accepting_new_patients": true,
+      "next_available": "2026-04-13T08:30:00",
+      "days_until_available": 2,
+      "available_slots": ["8:30 AM", "10:00 AM", "1:00 PM", "3:30 PM"]
+    },
+    "visit_types": ["MRI", "CT Scan", "X-Ray", "Ultrasound"],
+    "copay_estimate": "$50",
+    "booking_link": "https://nyulangone.org/book/yuki-tanaka",
+    "composite_score": 74
+  },
+  {
+    "doctor_id": "DOC028",
+    "name": "Dr. Samantha Reed, MD",
+    "specialty": "Physical Medicine & Rehabilitation",
+    "sub_specialty": "Pain Management",
+    "practice_name": "NYU Langone Orthopedics",
+    "address": {
+      "street": "333 E 38th St",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10016"
+    },
+    "distance_from_user_miles": 0.4,
+    "contact": {
+      "phone": "(212) 555-2836",
+      "website": "https://nyulangone.org/doctors/samantha-reed"
+    },
+    "ratings": {
+      "overall": 4.7,
+      "bedside_manner": 4.8,
+      "wait_time": 4.3,
+      "staff_friendliness": 4.6,
+      "total_reviews": 267
+    },
+    "insurance": {
+      "accepted": ["Aetna", "BlueCross BlueShield", "Cigna", "UnitedHealthcare", "Medicare", "Oxford"],
+      "user_insurance_match": true
+    },
+    "availability": {
+      "accepting_new_patients": true,
+      "next_available": "2026-04-18T14:00:00",
+      "days_until_available": 7,
+      "available_slots": ["2:00 PM", "4:00 PM"]
+    },
+    "visit_types": ["Consultation", "Injection", "Physical Therapy Referral", "Telehealth"],
+    "copay_estimate": "$40",
+    "booking_link": "https://nyulangone.org/book/samantha-reed",
+    "composite_score": 88
+  },
+  {
+    "doctor_id": "DOC029",
+    "name": "Dr. Franklin Okafor, MD",
+    "specialty": "Cardiologist",
+    "sub_specialty": "Electrophysiology",
+    "practice_name": "Lenox Hill Heart & Vascular",
+    "address": {
+      "street": "130 E 77th St",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10075"
+    },
+    "distance_from_user_miles": 2.2,
+    "contact": {
+      "phone": "(212) 555-2924",
+      "website": "https://northwell.edu/doctors/franklin-okafor"
+    },
+    "ratings": {
+      "overall": 4.8,
+      "bedside_manner": 4.7,
+      "wait_time": 4.2,
+      "staff_friendliness": 4.5,
+      "total_reviews": 342
+    },
+    "insurance": {
+      "accepted": ["Aetna", "BlueCross BlueShield", "Cigna", "UnitedHealthcare", "Medicare"],
+      "user_insurance_match": true
+    },
+    "availability": {
+      "accepting_new_patients": true,
+      "next_available": "2026-05-01T10:00:00",
+      "days_until_available": 20,
+      "available_slots": ["10:00 AM", "1:30 PM"]
+    },
+    "visit_types": ["Consultation", "Holter Monitor", "Ablation Follow-Up", "Telehealth"],
+    "copay_estimate": "$50",
+    "booking_link": "https://northwell.edu/book/franklin-okafor",
+    "composite_score": 91
+  },
+  {
+    "doctor_id": "DOC030",
+    "name": "Dr. Grace Kim, MD",
+    "specialty": "Psychiatrist",
+    "sub_specialty": "Child & Adolescent Psychiatry",
+    "practice_name": "Columbia Child Psychiatry",
+    "address": {
+      "street": "3959 Broadway",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10032"
+    },
+    "distance_from_user_miles": 4.5,
+    "contact": {
+      "phone": "(212) 555-3011",
+      "website": "https://columbiadoctors.org/grace-kim"
+    },
+    "ratings": {
+      "overall": 4.9,
+      "bedside_manner": 5.0,
+      "wait_time": 4.4,
+      "staff_friendliness": 4.8,
+      "total_reviews": 289
+    },
+    "insurance": {
+      "accepted": ["Aetna", "BlueCross BlueShield", "Cigna", "UnitedHealthcare", "Oxford"],
+      "user_insurance_match": true
+    },
+    "availability": {
+      "accepting_new_patients": false,
+      "next_available": null,
+      "days_until_available": null,
+      "available_slots": []
+    },
+    "visit_types": ["Initial Evaluation", "Medication Management", "Telehealth"],
+    "copay_estimate": "$50",
+    "booking_link": "https://columbiadoctors.org/book/grace-kim",
+    "composite_score": 88
+  },
+  {
+    "doctor_id": "DOC031",
+    "name": "Dr. Steven Adler, MD",
+    "specialty": "Gastroenterologist",
+    "sub_specialty": "Hepatology",
+    "practice_name": "Mount Sinai Liver Diseases",
+    "address": {
+      "street": "1468 Madison Ave",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10029"
+    },
+    "distance_from_user_miles": 2.7,
+    "contact": {
+      "phone": "(212) 555-3148",
+      "website": "https://mountsinai.org/doctors/steven-adler"
+    },
+    "ratings": {
+      "overall": 4.6,
+      "bedside_manner": 4.6,
+      "wait_time": 3.9,
+      "staff_friendliness": 4.3,
+      "total_reviews": 188
+    },
+    "insurance": {
+      "accepted": ["Aetna", "BlueCross BlueShield", "Cigna", "UnitedHealthcare", "Medicare"],
+      "user_insurance_match": true
+    },
+    "availability": {
+      "accepting_new_patients": true,
+      "next_available": "2026-05-06T09:00:00",
+      "days_until_available": 25,
+      "available_slots": ["9:00 AM", "11:30 AM"]
+    },
+    "visit_types": ["Consultation", "Liver Biopsy", "Telehealth", "Follow-Up"],
+    "copay_estimate": "$50",
+    "booking_link": "https://mountsinai.org/book/steven-adler",
+    "composite_score": 79
+  },
+  {
+    "doctor_id": "DOC032",
+    "name": "Dr. Monica Gupta, MD",
+    "specialty": "Endocrinologist",
+    "sub_specialty": "Thyroid Disorders",
+    "practice_name": "NYU Langone Endocrinology",
+    "address": {
+      "street": "530 First Ave",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10016"
+    },
+    "distance_from_user_miles": 0.5,
+    "contact": {
+      "phone": "(212) 555-3237",
+      "website": "https://nyulangone.org/doctors/monica-gupta"
+    },
+    "ratings": {
+      "overall": 4.7,
+      "bedside_manner": 4.8,
+      "wait_time": 4.2,
+      "staff_friendliness": 4.5,
+      "total_reviews": 226
+    },
+    "insurance": {
+      "accepted": ["Aetna", "BlueCross BlueShield", "UnitedHealthcare", "Medicare", "Cigna"],
+      "user_insurance_match": true
+    },
+    "availability": {
+      "accepting_new_patients": true,
+      "next_available": "2026-04-24T11:00:00",
+      "days_until_available": 13,
+      "available_slots": ["11:00 AM", "2:30 PM", "4:00 PM"]
+    },
+    "visit_types": ["Consultation", "Thyroid Ultrasound", "Telehealth", "Follow-Up"],
+    "copay_estimate": "$40",
+    "booking_link": "https://nyulangone.org/book/monica-gupta",
+    "composite_score": 86
+  },
+  {
+    "doctor_id": "DOC033",
+    "name": "Dr. William Foster, MD",
+    "specialty": "Primary Care Physician",
+    "sub_specialty": "Internal Medicine",
+    "practice_name": "HealthFirst Flatiron",
+    "address": {
+      "street": "79 5th Ave",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10003"
+    },
+    "distance_from_user_miles": 1.3,
+    "contact": {
+      "phone": "(212) 555-3329",
+      "website": "https://healthfirstflatiron.com/william-foster"
+    },
+    "ratings": {
+      "overall": 4.3,
+      "bedside_manner": 4.4,
+      "wait_time": 4.1,
+      "staff_friendliness": 4.2,
+      "total_reviews": 112
+    },
+    "insurance": {
+      "accepted": ["Cigna", "EmblemHealth", "Humana", "Oscar Health", "Medicaid"],
+      "user_insurance_match": false
+    },
+    "availability": {
+      "accepting_new_patients": true,
+      "next_available": "2026-04-11T09:00:00",
+      "days_until_available": 0,
+      "available_slots": ["9:00 AM", "10:30 AM", "12:00 PM"]
+    },
+    "visit_types": ["Annual Checkup", "Sick Visit", "Telehealth"],
+    "copay_estimate": "Out of network — estimate $120",
+    "booking_link": "https://healthfirstflatiron.com/book/william-foster",
     "composite_score": 65
+  },
+  {
+    "doctor_id": "DOC034",
+    "name": "Dr. Alicia Moreno, MD",
+    "specialty": "OB-GYN",
+    "sub_specialty": "Reproductive Endocrinology",
+    "practice_name": "Columbia Fertility Center",
+    "address": {
+      "street": "2950 Broadway",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10025"
+    },
+    "distance_from_user_miles": 3.8,
+    "contact": {
+      "phone": "(212) 555-3416",
+      "website": "https://columbiadoctors.org/alicia-moreno"
+    },
+    "ratings": {
+      "overall": 4.8,
+      "bedside_manner": 4.9,
+      "wait_time": 4.3,
+      "staff_friendliness": 4.7,
+      "total_reviews": 367
+    },
+    "insurance": {
+      "accepted": ["Aetna", "BlueCross BlueShield", "Cigna", "UnitedHealthcare", "Oxford"],
+      "user_insurance_match": true
+    },
+    "availability": {
+      "accepting_new_patients": true,
+      "next_available": "2026-05-12T10:00:00",
+      "days_until_available": 31,
+      "available_slots": ["10:00 AM", "1:00 PM"]
+    },
+    "visit_types": ["Consultation", "IVF Management", "Fertility Preservation", "Telehealth"],
+    "copay_estimate": "$50",
+    "booking_link": "https://columbiadoctors.org/book/alicia-moreno",
+    "composite_score": 93
+  },
+  {
+    "doctor_id": "DOC035",
+    "name": "Dr. Harold Stern, MD",
+    "specialty": "Cardiologist",
+    "sub_specialty": "Preventive Cardiology",
+    "practice_name": "NYU Langone Cardiology",
+    "address": {
+      "street": "530 First Ave",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10016"
+    },
+    "distance_from_user_miles": 0.5,
+    "contact": {
+      "phone": "(212) 555-3504",
+      "website": "https://nyulangone.org/doctors/harold-stern"
+    },
+    "ratings": {
+      "overall": 4.7,
+      "bedside_manner": 4.7,
+      "wait_time": 4.2,
+      "staff_friendliness": 4.5,
+      "total_reviews": 303
+    },
+    "insurance": {
+      "accepted": ["Aetna", "BlueCross BlueShield", "Cigna", "UnitedHealthcare", "Medicare", "Oxford"],
+      "user_insurance_match": true
+    },
+    "availability": {
+      "accepting_new_patients": true,
+      "next_available": "2026-04-22T09:30:00",
+      "days_until_available": 11,
+      "available_slots": ["9:30 AM", "11:00 AM", "3:00 PM"]
+    },
+    "visit_types": ["Consultation", "EKG", "Echo", "Telehealth"],
+    "copay_estimate": "$40",
+    "booking_link": "https://nyulangone.org/book/harold-stern",
+    "composite_score": 89
+  },
+  {
+    "doctor_id": "DOC036",
+    "name": "Dr. Isabelle Fontaine, MD",
+    "specialty": "Dermatologist",
+    "sub_specialty": "Pediatric Dermatology",
+    "practice_name": "Weill Cornell Dermatology",
+    "address": {
+      "street": "1305 York Ave",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10021"
+    },
+    "distance_from_user_miles": 2.7,
+    "contact": {
+      "phone": "(212) 555-3612",
+      "website": "https://weillcornell.org/doctors/isabelle-fontaine"
+    },
+    "ratings": {
+      "overall": 4.6,
+      "bedside_manner": 4.8,
+      "wait_time": 4.0,
+      "staff_friendliness": 4.5,
+      "total_reviews": 241
+    },
+    "insurance": {
+      "accepted": ["Aetna", "BlueCross BlueShield", "Cigna", "UnitedHealthcare", "Oxford"],
+      "user_insurance_match": true
+    },
+    "availability": {
+      "accepting_new_patients": true,
+      "next_available": "2026-04-29T10:00:00",
+      "days_until_available": 18,
+      "available_slots": ["10:00 AM", "2:00 PM"]
+    },
+    "visit_types": ["Skin Exam", "Eczema Treatment", "Acne Treatment", "Telehealth"],
+    "copay_estimate": "$40",
+    "booking_link": "https://weillcornell.org/book/isabelle-fontaine",
+    "composite_score": 83
+  },
+  {
+    "doctor_id": "DOC037",
+    "name": "Dr. Nathan Cooper, MD",
+    "specialty": "Primary Care Physician",
+    "sub_specialty": "Adolescent Medicine",
+    "practice_name": "One Medical Union Square",
+    "address": {
+      "street": "44 E 17th St",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10003"
+    },
+    "distance_from_user_miles": 0.9,
+    "contact": {
+      "phone": "(212) 555-3708",
+      "website": "https://onemedical.com/nyc/nathan-cooper"
+    },
+    "ratings": {
+      "overall": 4.7,
+      "bedside_manner": 4.8,
+      "wait_time": 4.7,
+      "staff_friendliness": 4.8,
+      "total_reviews": 389
+    },
+    "insurance": {
+      "accepted": ["Aetna", "BlueCross BlueShield", "Cigna", "UnitedHealthcare", "Oscar Health"],
+      "user_insurance_match": true
+    },
+    "availability": {
+      "accepting_new_patients": true,
+      "next_available": "2026-04-12T14:00:00",
+      "days_until_available": 1,
+      "available_slots": ["2:00 PM", "3:30 PM", "5:00 PM"]
+    },
+    "visit_types": ["Annual Checkup", "Sick Visit", "Telehealth", "STI Testing"],
+    "copay_estimate": "$20",
+    "booking_link": "https://onemedical.com/book/nathan-cooper",
+    "composite_score": 94
+  },
+  {
+    "doctor_id": "DOC038",
+    "name": "Dr. Linda Zhao, MD",
+    "specialty": "Psychiatrist",
+    "sub_specialty": "Geriatric Psychiatry",
+    "practice_name": "Mount Sinai Psychiatry",
+    "address": {
+      "street": "1425 Madison Ave",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10029"
+    },
+    "distance_from_user_miles": 2.6,
+    "contact": {
+      "phone": "(212) 555-3815",
+      "website": "https://mountsinai.org/doctors/linda-zhao"
+    },
+    "ratings": {
+      "overall": 4.5,
+      "bedside_manner": 4.7,
+      "wait_time": 4.0,
+      "staff_friendliness": 4.3,
+      "total_reviews": 159
+    },
+    "insurance": {
+      "accepted": ["Aetna", "BlueCross BlueShield", "Medicare", "Oxford"],
+      "user_insurance_match": true
+    },
+    "availability": {
+      "accepting_new_patients": true,
+      "next_available": "2026-05-03T11:00:00",
+      "days_until_available": 22,
+      "available_slots": ["11:00 AM", "2:00 PM"]
+    },
+    "visit_types": ["Initial Evaluation", "Medication Management", "Telehealth"],
+    "copay_estimate": "$40",
+    "booking_link": "https://mountsinai.org/book/linda-zhao",
+    "composite_score": 77
+  },
+  {
+    "doctor_id": "DOC039",
+    "name": "Dr. Omar Hassan, MD",
+    "specialty": "Orthopedic Surgeon",
+    "sub_specialty": "Spine Surgery",
+    "practice_name": "Hospital for Special Surgery",
+    "address": {
+      "street": "535 E 70th St",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10021"
+    },
+    "distance_from_user_miles": 2.8,
+    "contact": {
+      "phone": "(212) 555-3921",
+      "website": "https://hss.edu/doctors/omar-hassan"
+    },
+    "ratings": {
+      "overall": 4.9,
+      "bedside_manner": 4.8,
+      "wait_time": 4.3,
+      "staff_friendliness": 4.7,
+      "total_reviews": 476
+    },
+    "insurance": {
+      "accepted": ["Aetna", "BlueCross BlueShield", "Cigna", "UnitedHealthcare", "Oxford", "Medicare"],
+      "user_insurance_match": true
+    },
+    "availability": {
+      "accepting_new_patients": true,
+      "next_available": "2026-05-20T09:00:00",
+      "days_until_available": 39,
+      "available_slots": ["9:00 AM"]
+    },
+    "visit_types": ["Consultation", "Pre-Op Evaluation", "Post-Op Follow-Up", "Second Opinion"],
+    "copay_estimate": "$50",
+    "booking_link": "https://hss.edu/book/omar-hassan",
+    "composite_score": 96
+  },
+  {
+    "doctor_id": "DOC040",
+    "name": "Dr. Valerie Osei, MD",
+    "specialty": "Primary Care Physician",
+    "sub_specialty": "Internal Medicine",
+    "practice_name": "Harlem Health Center",
+    "address": {
+      "street": "2238 5th Ave",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10037"
+    },
+    "distance_from_user_miles": 3.9,
+    "contact": {
+      "phone": "(212) 555-4019",
+      "website": "https://harlemhealthcenter.org/valerie-osei"
+    },
+    "ratings": {
+      "overall": 4.5,
+      "bedside_manner": 4.7,
+      "wait_time": 4.1,
+      "staff_friendliness": 4.5,
+      "total_reviews": 143
+    },
+    "insurance": {
+      "accepted": ["Medicaid", "Medicare", "EmblemHealth", "Cigna", "Aetna"],
+      "user_insurance_match": true
+    },
+    "availability": {
+      "accepting_new_patients": true,
+      "next_available": "2026-04-13T09:00:00",
+      "days_until_available": 2,
+      "available_slots": ["9:00 AM", "11:00 AM", "3:00 PM"]
+    },
+    "visit_types": ["Annual Checkup", "Sick Visit", "Telehealth", "Chronic Disease Management"],
+    "copay_estimate": "$0",
+    "booking_link": "https://harlemhealthcenter.org/book/valerie-osei",
+    "composite_score": 78
+  },
+  {
+    "doctor_id": "DOC041",
+    "name": "Dr. Peter Novak, MD",
+    "specialty": "Pulmonologist",
+    "sub_specialty": "Critical Care",
+    "practice_name": "Weill Cornell Pulmonology",
+    "address": {
+      "street": "1300 York Ave",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10065"
+    },
+    "distance_from_user_miles": 2.9,
+    "contact": {
+      "phone": "(212) 555-4113",
+      "website": "https://weillcornell.org/doctors/peter-novak"
+    },
+    "ratings": {
+      "overall": 4.6,
+      "bedside_manner": 4.6,
+      "wait_time": 4.0,
+      "staff_friendliness": 4.3,
+      "total_reviews": 174
+    },
+    "insurance": {
+      "accepted": ["Aetna", "BlueCross BlueShield", "UnitedHealthcare", "Oxford", "Medicare"],
+      "user_insurance_match": true
+    },
+    "availability": {
+      "accepting_new_patients": true,
+      "next_available": "2026-05-04T10:00:00",
+      "days_until_available": 23,
+      "available_slots": ["10:00 AM", "2:00 PM"]
+    },
+    "visit_types": ["Consultation", "PFT", "Bronchoscopy Follow-Up", "Telehealth"],
+    "copay_estimate": "$50",
+    "booking_link": "https://weillcornell.org/book/peter-novak",
+    "composite_score": 80
+  },
+  {
+    "doctor_id": "DOC042",
+    "name": "Dr. Diana Bell, MD",
+    "specialty": "Allergist",
+    "sub_specialty": "Food Allergy",
+    "practice_name": "Icahn School of Medicine Allergy",
+    "address": {
+      "street": "1425 Madison Ave",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10029"
+    },
+    "distance_from_user_miles": 2.6,
+    "contact": {
+      "phone": "(212) 555-4206",
+      "website": "https://mountsinai.org/doctors/diana-bell"
+    },
+    "ratings": {
+      "overall": 4.8,
+      "bedside_manner": 4.9,
+      "wait_time": 4.4,
+      "staff_friendliness": 4.7,
+      "total_reviews": 258
+    },
+    "insurance": {
+      "accepted": ["Aetna", "BlueCross BlueShield", "Cigna", "UnitedHealthcare", "Medicare"],
+      "user_insurance_match": true
+    },
+    "availability": {
+      "accepting_new_patients": true,
+      "next_available": "2026-04-20T09:00:00",
+      "days_until_available": 9,
+      "available_slots": ["9:00 AM", "11:00 AM", "3:00 PM"]
+    },
+    "visit_types": ["Allergy Testing", "Food Challenge", "Oral Immunotherapy", "Telehealth"],
+    "copay_estimate": "$40",
+    "booking_link": "https://mountsinai.org/book/diana-bell",
+    "composite_score": 90
+  },
+  {
+    "doctor_id": "DOC043",
+    "name": "Dr. George Elliott, MD",
+    "specialty": "Urologist",
+    "sub_specialty": "Pediatric Urology",
+    "practice_name": "NewYork-Presbyterian Urology",
+    "address": {
+      "street": "622 W 168th St",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10032"
+    },
+    "distance_from_user_miles": 4.4,
+    "contact": {
+      "phone": "(212) 555-4317",
+      "website": "https://nyp.org/doctors/george-elliott"
+    },
+    "ratings": {
+      "overall": 4.7,
+      "bedside_manner": 4.8,
+      "wait_time": 4.1,
+      "staff_friendliness": 4.5,
+      "total_reviews": 202
+    },
+    "insurance": {
+      "accepted": ["Aetna", "BlueCross BlueShield", "Cigna", "UnitedHealthcare", "Medicare", "Medicaid"],
+      "user_insurance_match": true
+    },
+    "availability": {
+      "accepting_new_patients": true,
+      "next_available": "2026-05-09T11:00:00",
+      "days_until_available": 28,
+      "available_slots": ["11:00 AM", "2:30 PM"]
+    },
+    "visit_types": ["Consultation", "Cystoscopy", "Post-Op Follow-Up"],
+    "copay_estimate": "$50",
+    "booking_link": "https://nyp.org/book/george-elliott",
+    "composite_score": 84
+  },
+  {
+    "doctor_id": "DOC044",
+    "name": "Dr. Amanda Pierce, MD",
+    "specialty": "Hematologist",
+    "sub_specialty": "Bleeding Disorders",
+    "practice_name": "Weill Cornell Hematology",
+    "address": {
+      "street": "1300 York Ave",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10065"
+    },
+    "distance_from_user_miles": 2.9,
+    "contact": {
+      "phone": "(212) 555-4422",
+      "website": "https://weillcornell.org/doctors/amanda-pierce"
+    },
+    "ratings": {
+      "overall": 4.7,
+      "bedside_manner": 4.8,
+      "wait_time": 4.2,
+      "staff_friendliness": 4.6,
+      "total_reviews": 189
+    },
+    "insurance": {
+      "accepted": ["Aetna", "BlueCross BlueShield", "Cigna", "UnitedHealthcare", "Medicare"],
+      "user_insurance_match": true
+    },
+    "availability": {
+      "accepting_new_patients": true,
+      "next_available": "2026-04-26T10:00:00",
+      "days_until_available": 15,
+      "available_slots": ["10:00 AM", "1:30 PM"]
+    },
+    "visit_types": ["Consultation", "Bone Marrow Biopsy", "Telehealth", "Follow-Up"],
+    "copay_estimate": "$50",
+    "booking_link": "https://weillcornell.org/book/amanda-pierce",
+    "composite_score": 85
+  },
+  {
+    "doctor_id": "DOC045",
+    "name": "Dr. Raymond Torres, MD",
+    "specialty": "Primary Care Physician",
+    "sub_specialty": "Family Medicine",
+    "practice_name": "Washington Heights Community Health",
+    "address": {
+      "street": "600 W 158th St",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10032"
+    },
+    "distance_from_user_miles": 4.6,
+    "contact": {
+      "phone": "(212) 555-4518",
+      "website": "https://whcommunityhealth.org/raymond-torres"
+    },
+    "ratings": {
+      "overall": 4.4,
+      "bedside_manner": 4.6,
+      "wait_time": 3.9,
+      "staff_friendliness": 4.4,
+      "total_reviews": 121
+    },
+    "insurance": {
+      "accepted": ["Medicaid", "Medicare", "EmblemHealth", "Aetna", "Humana"],
+      "user_insurance_match": true
+    },
+    "availability": {
+      "accepting_new_patients": true,
+      "next_available": "2026-04-12T09:00:00",
+      "days_until_available": 1,
+      "available_slots": ["9:00 AM", "10:30 AM", "2:00 PM", "4:00 PM"]
+    },
+    "visit_types": ["Annual Checkup", "Sick Visit", "Chronic Disease Management", "Telehealth"],
+    "copay_estimate": "$0",
+    "booking_link": "https://whcommunityhealth.org/book/raymond-torres",
+    "composite_score": 71
+  },
+  {
+    "doctor_id": "DOC046",
+    "name": "Dr. Stephanie Wu, MD",
+    "specialty": "Ophthalmologist",
+    "sub_specialty": "Glaucoma",
+    "practice_name": "Manhattan Eye & Ear",
+    "address": {
+      "street": "210 E 64th St",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10065"
+    },
+    "distance_from_user_miles": 2.4,
+    "contact": {
+      "phone": "(212) 555-4619",
+      "website": "https://manhattaneyeear.com/stephanie-wu"
+    },
+    "ratings": {
+      "overall": 4.8,
+      "bedside_manner": 4.7,
+      "wait_time": 4.4,
+      "staff_friendliness": 4.6,
+      "total_reviews": 294
+    },
+    "insurance": {
+      "accepted": ["Aetna", "BlueCross BlueShield", "UnitedHealthcare", "Oxford", "Medicare"],
+      "user_insurance_match": true
+    },
+    "availability": {
+      "accepting_new_patients": true,
+      "next_available": "2026-04-19T10:00:00",
+      "days_until_available": 8,
+      "available_slots": ["10:00 AM", "12:00 PM", "3:00 PM"]
+    },
+    "visit_types": ["Eye Exam", "Visual Field Test", "Glaucoma Management", "Telehealth"],
+    "copay_estimate": "$40",
+    "booking_link": "https://manhattaneyeear.com/book/stephanie-wu",
+    "composite_score": 89
+  },
+  {
+    "doctor_id": "DOC047",
+    "name": "Dr. Patrick Donnelly, MD",
+    "specialty": "Neurologist",
+    "sub_specialty": "Epilepsy",
+    "practice_name": "NYU Langone Neurology",
+    "address": {
+      "street": "222 E 41st St",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10017"
+    },
+    "distance_from_user_miles": 0.6,
+    "contact": {
+      "phone": "(212) 555-4722",
+      "website": "https://nyulangone.org/doctors/patrick-donnelly"
+    },
+    "ratings": {
+      "overall": 4.6,
+      "bedside_manner": 4.7,
+      "wait_time": 4.0,
+      "staff_friendliness": 4.4,
+      "total_reviews": 197
+    },
+    "insurance": {
+      "accepted": ["Aetna", "BlueCross BlueShield", "Cigna", "UnitedHealthcare", "Medicare"],
+      "user_insurance_match": true
+    },
+    "availability": {
+      "accepting_new_patients": true,
+      "next_available": "2026-05-07T10:00:00",
+      "days_until_available": 26,
+      "available_slots": ["10:00 AM", "2:00 PM"]
+    },
+    "visit_types": ["Consultation", "EEG", "Telehealth", "Follow-Up"],
+    "copay_estimate": "$50",
+    "booking_link": "https://nyulangone.org/book/patrick-donnelly",
+    "composite_score": 81
+  },
+  {
+    "doctor_id": "DOC048",
+    "name": "Dr. Claudia Reyes, MD",
+    "specialty": "Pediatrician",
+    "sub_specialty": "Neonatology",
+    "practice_name": "NewYork-Presbyterian Morgan Stanley Children's",
+    "address": {
+      "street": "3959 Broadway",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10032"
+    },
+    "distance_from_user_miles": 4.5,
+    "contact": {
+      "phone": "(212) 555-4836",
+      "website": "https://nyp.org/doctors/claudia-reyes"
+    },
+    "ratings": {
+      "overall": 4.9,
+      "bedside_manner": 5.0,
+      "wait_time": 4.4,
+      "staff_friendliness": 4.8,
+      "total_reviews": 321
+    },
+    "insurance": {
+      "accepted": ["Aetna", "BlueCross BlueShield", "Cigna", "UnitedHealthcare", "Medicaid", "Medicare"],
+      "user_insurance_match": true
+    },
+    "availability": {
+      "accepting_new_patients": true,
+      "next_available": "2026-04-15T11:00:00",
+      "days_until_available": 4,
+      "available_slots": ["11:00 AM", "2:00 PM"]
+    },
+    "visit_types": ["Well Visit", "Sick Visit", "Newborn Care", "Telehealth"],
+    "copay_estimate": "$20",
+    "booking_link": "https://nyp.org/book/claudia-reyes",
+    "composite_score": 95
+  },
+  {
+    "doctor_id": "DOC049",
+    "name": "Dr. Howard Stein, MD",
+    "specialty": "Gastroenterologist",
+    "sub_specialty": "Colorectal Cancer Screening",
+    "practice_name": "Weill Cornell Gastroenterology",
+    "address": {
+      "street": "1315 York Ave",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10021"
+    },
+    "distance_from_user_miles": 2.8,
+    "contact": {
+      "phone": "(212) 555-4941",
+      "website": "https://weillcornell.org/doctors/howard-stein"
+    },
+    "ratings": {
+      "overall": 4.5,
+      "bedside_manner": 4.5,
+      "wait_time": 4.0,
+      "staff_friendliness": 4.3,
+      "total_reviews": 168
+    },
+    "insurance": {
+      "accepted": ["Aetna", "BlueCross BlueShield", "Cigna", "UnitedHealthcare", "Oxford", "Medicare"],
+      "user_insurance_match": true
+    },
+    "availability": {
+      "accepting_new_patients": true,
+      "next_available": "2026-04-27T09:00:00",
+      "days_until_available": 16,
+      "available_slots": ["9:00 AM", "11:30 AM", "2:00 PM"]
+    },
+    "visit_types": ["Consultation", "Colonoscopy", "Endoscopy", "Follow-Up"],
+    "copay_estimate": "$50",
+    "booking_link": "https://weillcornell.org/book/howard-stein",
+    "composite_score": 78
+  },
+  {
+    "doctor_id": "DOC050",
+    "name": "Dr. Aisha Okonkwo, MD",
+    "specialty": "Primary Care Physician",
+    "sub_specialty": "Internal Medicine",
+    "practice_name": "Brooklyn Heights Medical",
+    "address": {
+      "street": "300 Cadman Plaza W",
+      "city": "Brooklyn",
+      "state": "NY",
+      "zip": "11201"
+    },
+    "distance_from_user_miles": 5.1,
+    "contact": {
+      "phone": "(718) 555-5012",
+      "website": "https://brooklynheightsmedical.com/aisha-okonkwo"
+    },
+    "ratings": {
+      "overall": 4.7,
+      "bedside_manner": 4.8,
+      "wait_time": 4.4,
+      "staff_friendliness": 4.6,
+      "total_reviews": 213
+    },
+    "insurance": {
+      "accepted": ["Aetna", "BlueCross BlueShield", "Cigna", "EmblemHealth", "Medicaid"],
+      "user_insurance_match": true
+    },
+    "availability": {
+      "accepting_new_patients": true,
+      "next_available": "2026-04-14T10:00:00",
+      "days_until_available": 3,
+      "available_slots": ["10:00 AM", "12:30 PM", "3:00 PM"]
+    },
+    "visit_types": ["Annual Checkup", "Sick Visit", "Telehealth", "Chronic Disease Management"],
+    "copay_estimate": "$20",
+    "booking_link": "https://brooklynheightsmedical.com/book/aisha-okonkwo",
+    "composite_score": 85
+  },
+  {
+    "doctor_id": "DOC051",
+    "name": "Dr. Edward Lawson, MD",
+    "specialty": "Surgeon",
+    "sub_specialty": "Colorectal Surgery",
+    "practice_name": "Mount Sinai Colorectal Surgery",
+    "address": {
+      "street": "5 E 98th St",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10029"
+    },
+    "distance_from_user_miles": 2.1,
+    "contact": {
+      "phone": "(212) 555-5128",
+      "website": "https://mountsinai.org/doctors/edward-lawson"
+    },
+    "ratings": {
+      "overall": 4.6,
+      "bedside_manner": 4.6,
+      "wait_time": 4.1,
+      "staff_friendliness": 4.4,
+      "total_reviews": 192
+    },
+    "insurance": {
+      "accepted": ["Aetna", "BlueCross BlueShield", "Cigna", "UnitedHealthcare", "Medicare"],
+      "user_insurance_match": true
+    },
+    "availability": {
+      "accepting_new_patients": true,
+      "next_available": "2026-05-14T09:00:00",
+      "days_until_available": 33,
+      "available_slots": ["9:00 AM", "11:00 AM"]
+    },
+    "visit_types": ["Consultation", "Pre-Op Evaluation", "Post-Op Follow-Up", "Second Opinion"],
+    "copay_estimate": "$50",
+    "booking_link": "https://mountsinai.org/book/edward-lawson",
+    "composite_score": 79
+  },
+  {
+    "doctor_id": "DOC052",
+    "name": "Dr. Natasha Ivanova, MD",
+    "specialty": "Rheumatologist",
+    "sub_specialty": "Lupus & Connective Tissue",
+    "practice_name": "NYU Langone Rheumatology",
+    "address": {
+      "street": "333 E 38th St",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10016"
+    },
+    "distance_from_user_miles": 0.4,
+    "contact": {
+      "phone": "(212) 555-5214",
+      "website": "https://nyulangone.org/doctors/natasha-ivanova"
+    },
+    "ratings": {
+      "overall": 4.8,
+      "bedside_manner": 4.9,
+      "wait_time": 4.3,
+      "staff_friendliness": 4.7,
+      "total_reviews": 243
+    },
+    "insurance": {
+      "accepted": ["Aetna", "BlueCross BlueShield", "Cigna", "UnitedHealthcare", "Oxford", "Medicare"],
+      "user_insurance_match": true
+    },
+    "availability": {
+      "accepting_new_patients": true,
+      "next_available": "2026-05-01T11:00:00",
+      "days_until_available": 20,
+      "available_slots": ["11:00 AM", "2:30 PM"]
+    },
+    "visit_types": ["Consultation", "Joint Injection", "Infusion Therapy", "Telehealth"],
+    "copay_estimate": "$50",
+    "booking_link": "https://nyulangone.org/book/natasha-ivanova",
+    "composite_score": 91
+  },
+  {
+    "doctor_id": "DOC053",
+    "name": "Dr. Timothy Blake, MD",
+    "specialty": "Primary Care Physician",
+    "sub_specialty": "Internal Medicine",
+    "practice_name": "Upper East Side Medical Associates",
+    "address": {
+      "street": "1020 Park Ave",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10028"
+    },
+    "distance_from_user_miles": 2.0,
+    "contact": {
+      "phone": "(212) 555-5339",
+      "website": "https://uesmedicalassociates.com/timothy-blake"
+    },
+    "ratings": {
+      "overall": 4.4,
+      "bedside_manner": 4.5,
+      "wait_time": 4.2,
+      "staff_friendliness": 4.3,
+      "total_reviews": 144
+    },
+    "insurance": {
+      "accepted": ["Oxford", "Cigna", "Aetna", "BlueCross BlueShield"],
+      "user_insurance_match": false
+    },
+    "availability": {
+      "accepting_new_patients": true,
+      "next_available": "2026-04-11T11:00:00",
+      "days_until_available": 0,
+      "available_slots": ["11:00 AM", "1:00 PM", "3:00 PM"]
+    },
+    "visit_types": ["Annual Checkup", "Sick Visit", "Executive Physical", "Telehealth"],
+    "copay_estimate": "Out of network — estimate $200",
+    "booking_link": "https://uesmedicalassociates.com/book/timothy-blake",
+    "composite_score": 63
   }
 ]
